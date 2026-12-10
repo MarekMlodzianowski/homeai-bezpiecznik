@@ -1,0 +1,3 @@
+{"id": "2026-12-10-apt-security", "action": "apt-security", "args": [], "title": "Poprawka glibc (USN-9730-1)",
+ "reason": "Prasówka 10.12 glibc-cve-2026-136270: libc6 2.43-2ubuntu2.8 dla resolute.", "issue": "glibc-cve-2026-136270", "priority": "wazne",
+ "created": "2026-12-10T06:45:00+01:00", "createdBy": "Bezpiecznik (chmura)"}
