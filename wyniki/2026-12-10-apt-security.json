@@ -6,6 +6,19 @@
   "args": [],
   "title": "Poprawka glibc (USN-9730-1)",
   "priority": "wazne",
-  "status": "w toku",
-  "startedAt": "2026-12-10T07:04:45+00:00"
+  "status": "zrobione",
+  "startedAt": "2026-12-10T07:04:45+00:00",
+  "finishedAt": "2026-12-10T07:05:44+00:00",
+  "result": {
+    "ok": true,
+    "code": 0,
+    "action": "apt-security",
+    "args": [],
+    "rolledBack": false,
+    "summary": "Poprawki security: przed 9, po 0. Serwer czeka na restart (krok Marka).",
+    "before": 9,
+    "after": 0,
+    "output": "(Reading database ... 50%\n(Reading database ... 55%\n(Reading database ... 60%\n(Reading database ... 65%\n(Reading database ... 70%\n(Reading database ... 75%\n(Reading database ... 80%\n(Reading database ... 85%\n(Reading database ... 90%\n(Reading database ... 95%\n(Reading database ... 100%\n(Reading database ... 146187 files and directories currently installed.)\nPreparing to unpack .../rsyslog_8.2512.0-1ubuntu4.5_amd64.deb ...\nUnpacking rsyslog (8.2512.0-1ubuntu4.5) over (8.2512.0-1ubuntu4.4) ...\nSetting up rsyslog (8.2512.0-1ubuntu4.5) ...\nwarn: The user `syslog' is already a member of `adm'.\nProcessing triggers for man-db (2.13.1-1build1) ...\n\nThe processor microcode seems to be up-to-date.\n\nRestarting services...\n\nService restarts being deferred:\n systemctl restart bluetooth.service\n /etc/needrestart/restart.d/dbus.service\n systemctl restart getty@tty1.service\n systemctl restart networkd-dispatcher.service\n systemctl restart systemd-logind.service\n systemctl restart unattended-upgrades.service\n systemctl restart wpa_supplicant.service\n\nNo containers need to be restarted.\n\nUser sessions running outdated binaries:\n home_ai @ session #14450: sshd-session[3042344]\n home_ai @ user manager: (sd-pam)[1693]\n home_ai @ user service: dbus.service[1745], mpris-proxy.service[1744]\n\nNo VM guests are running outdated hypervisor (qemu) binaries on this host.\nAll upgrades installed",
+    "rebootRequired": true
+  }
 }
