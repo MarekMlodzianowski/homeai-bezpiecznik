@@ -1,0 +1,11 @@
+{
+  "id": "2026-12-10-apt-security",
+  "executor": "wykonawca 0.2.2",
+  "host": "homeai",
+  "action": "apt-security",
+  "args": [],
+  "title": "Poprawka glibc (USN-9730-1)",
+  "priority": "wazne",
+  "status": "w toku",
+  "startedAt": "2026-12-10T07:04:45+00:00"
+}
