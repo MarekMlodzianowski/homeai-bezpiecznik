@@ -1,0 +1,11 @@
+{
+  "id": "2026-12-12-stan",
+  "executor": "wykonawca 0.2.2",
+  "host": "homeai",
+  "action": "state",
+  "args": [],
+  "title": "Stan homeai 12.12",
+  "priority": "informacyjne",
+  "status": "w toku",
+  "startedAt": "2026-12-12T07:04:47+00:00"
+}
