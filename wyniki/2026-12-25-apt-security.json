@@ -6,6 +6,19 @@
   "args": [],
   "title": "Poprawka glibc (USN-9923-1)",
   "priority": "wazne",
-  "status": "w toku",
-  "startedAt": "2026-12-25T07:01:01+00:00"
+  "status": "zrobione",
+  "startedAt": "2026-12-25T07:01:01+00:00",
+  "finishedAt": "2026-12-25T07:02:25+00:00",
+  "result": {
+    "ok": true,
+    "code": 0,
+    "action": "apt-security",
+    "args": [],
+    "rolledBack": false,
+    "summary": "Poprawki security: przed 1, po 0. Serwer czeka na restart (krok Marka).",
+    "before": 1,
+    "after": 0,
+    "output": "(Reading database ... 65%\n(Reading database ... 70%\n(Reading database ... 75%\n(Reading database ... 80%\n(Reading database ... 85%\n(Reading database ... 90%\n(Reading database ... 95%\n(Reading database ... 100%\n(Reading database ... 146187 files and directories currently installed.)\nPreparing to unpack .../libexpat1_2.7.4-1ubuntu0.6_amd64.deb ...\nUnpacking libexpat1:amd64 (2.7.4-1ubuntu0.6) over (2.7.4-1ubuntu0.5) ...\nSetting up libexpat1:amd64 (2.7.4-1ubuntu0.6) ...\nProcessing triggers for libc-bin (2.43-2ubuntu2.9) ...\n\nRunning kernel seems to be up-to-date.\n\nThe processor microcode seems to be up-to-date.\n\nRestarting services...\n systemctl restart ataraksja.service auth.service auto.service avahi-daemon.service bezpiecznik-panel.service cerber.service design.service dzielnicowy.service forma.service gate.service home-gpu-monitor.service homeai-power.service lektor.service momenty.service oko.service ostrosc.service petcat.service pobudka.service polkit.service prasowka.service przemiana.service puls.service rustdesk-health.service skany.service splat.service\n\nService restarts being deferred:\n systemctl restart bezpiecznik.service\n systemctl restart bluetooth.service\n /etc/needrestart/restart.d/dbus.service\n systemctl restart getty@tty1.service\n systemctl restart networkd-dispatcher.service\n systemctl restart systemd-logind.service\n systemctl restart unattended-upgrades.service\n systemctl restart wpa_supplicant.service\n\nNo containers need to be restarted.\n\nUser sessions running outdated binaries:\n home_ai @ session #6081: sshd-session[1317120]\n home_ai @ user manager: (sd-pam)[6101]\n home_ai @ user service: dbus.service[6157], mpris-proxy.service[6147]\n\nNo VM guests are running outdated hypervisor (qemu) binaries on this host.\nAll upgrades installed",
+    "rebootRequired": true
+  }
 }
