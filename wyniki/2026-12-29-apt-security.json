@@ -1,0 +1,11 @@
+{
+  "id": "2026-12-29-apt-security",
+  "executor": "wykonawca 0.2.2",
+  "host": "homeai",
+  "action": "apt-security",
+  "args": [],
+  "title": "Poprawki bezpieczeństwa: sudo (USN-9928-1)",
+  "priority": "wazne",
+  "status": "w toku",
+  "startedAt": "2026-12-29T07:04:45+00:00"
+}
