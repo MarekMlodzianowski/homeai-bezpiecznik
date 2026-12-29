@@ -6,6 +6,19 @@
   "args": [],
   "title": "Poprawki bezpieczeństwa: sudo (USN-9928-1)",
   "priority": "wazne",
-  "status": "w toku",
-  "startedAt": "2026-12-29T07:04:45+00:00"
+  "status": "zrobione",
+  "startedAt": "2026-12-29T07:04:45+00:00",
+  "finishedAt": "2026-12-29T07:05:26+00:00",
+  "result": {
+    "ok": true,
+    "code": 0,
+    "action": "apt-security",
+    "args": [],
+    "rolledBack": false,
+    "summary": "Poprawki security: przed 3, po 0.",
+    "before": 3,
+    "after": 0,
+    "output": "Log started: 2026-12-29  07:05:13\n(Reading database ... \n(Reading database ... 5%\n(Reading database ... 10%\n(Reading database ... 15%\n(Reading database ... 20%\n(Reading database ... 25%\n(Reading database ... 30%\n(Reading database ... 35%\n(Reading database ... 40%\n(Reading database ... 45%\n(Reading database ... 50%\n(Reading database ... 55%\n(Reading database ... 60%\n(Reading database ... 65%\n(Reading database ... 70%\n(Reading database ... 75%\n(Reading database ... 80%\n(Reading database ... 85%\n(Reading database ... 90%\n(Reading database ... 95%\n(Reading database ... 100%\n(Reading database ... 146187 files and directories currently installed.)\nPreparing to unpack .../libjxl0.11_0.11.1-6ubuntu4.5_amd64.deb ...\nUnpacking libjxl0.11:amd64 (0.11.1-6ubuntu4.5) over (0.11.1-6ubuntu4.4) ...\nSetting up libjxl0.11:amd64 (0.11.1-6ubuntu4.5) ...\nProcessing triggers for libc-bin (2.43-2ubuntu2.9) ...\n\nRunning kernel seems to be up-to-date.\n\nThe processor microcode seems to be up-to-date.\n\nNo services need to be restarted.\n\nNo containers need to be restarted.\n\nNo user sessions are running outdated binaries.\n\nNo VM guests are running outdated hypervisor (qemu) binaries on this host.\nAll upgrades installed",
+    "rebootRequired": false
+  }
 }
