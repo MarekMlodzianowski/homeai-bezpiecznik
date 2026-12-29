@@ -1,0 +1,11 @@
+{
+  "id": "2026-12-29-apt-security",
+  "action": "apt-security",
+  "args": [],
+  "title": "Poprawki bezpieczeństwa: sudo (USN-9928-1)",
+  "reason": "Prasówka 29.12: sudo USN-9928-1 (CVE-2026-155025, CVE-2026-155918), ważne.",
+  "issue": "ubuntu-sudo-usn-9928-1",
+  "priority": "wazne",
+  "created": "2026-12-29T06:45:00+01:00",
+  "createdBy": "Bezpiecznik (chmura)"
+}
